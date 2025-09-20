@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://4print.com/</loc>
+  </url>
+  <url>
+    <loc>https://4print.com/blog</loc>
+  </url>
+  <url>
+    <loc>https://4print.com/contact</loc>
+  </url>
+  <url>
+    <loc>https://4print.com/customer/account/login/referer/aHR0cHM6Ly80cHJpbnQuY29tL3BhY2thZ2luZy9vdGhlcnMuaHRtbA~~/</loc>
+  </url>
+
+  <!-- Booklets & Catalogs -->
+  <url><loc>https://4print.com/bulk-booklets.html</loc></url>
+  <url><loc>https://4print.com/bulk-catalogs.html</loc></url>
+  <url><loc>https://4print.com/newsletters.html</loc></url>
+  <url><loc>https://4print.com/short-run-booklets.html</loc></url>
+  <url><loc>https://4print.com/short-run-catalogs.html</loc></url>
+
+  <!-- Cards & Events -->
+  <url><loc>https://4print.com/marketing/cards-and-events/invitations.html</loc></url>
+  <url><loc>https://4print.com/marketing/cards-and-events/event-tickets.html</loc></url>
+  <url><loc>https://4print.com/marketing/cards-and-events/event-stickers.html</loc></url>
+  <url><loc>https://4print.com/marketing/cards-and-events/thank-you-cards.html</loc></url>
+  <url><loc>https://4print.com/marketing/cards-and-events/greeting-cards.html</loc></url>
+  <url><loc>https://4print.com/marketing/cards-and-events/gift-certificates.html</loc></url>
+
+  <!-- Advertising -->
+  <url><loc>https://4print.com/marketing/advertising/posters.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/hang-tags.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/door-hangers.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/magnets.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/rack-cards.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/sales-sheets.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/bookmarks.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/calendars.html</loc></url>
+  <url><loc>https://4print.com/marketing/advertising/counter-cards.html</loc></url>
+
+  <!-- Forms and Stationery -->
+  <url><loc>https://4print.com/marketing/forms-and-stationery/carbonless-forms.html</loc></url>
+  <url><loc>https://4print.com/marketing/forms-and-stationery/notepads.html</loc></url>
+  <url><loc>https://4print.com/marketing/forms-and-stationery/folders.html</loc></url>
+
+  <!-- Brochures & Flyers -->
+  <url><loc>https://4print.com/marketing/brochures-and-flyers/club-flyers.html</loc></url>
+
+  <!-- Postcards -->
+  <url><loc>https://4print.com/marketing/postcards/standard-postcards.html</loc></url>
+
+  <!-- Business Cards -->
+  <url><loc>https://4print.com/marketing/business-cards/standard-business-cards.html</loc></url>
+
+  <!-- Restaurants -->
+  <url><loc>https://4print.com/restaurants</loc></url>
+
+  <!-- Stickers & Labels (add others similarly as below) -->
+  <url><loc>https://4print.com/stickers-labels/stickers/custom-stickers.html</loc></url>
+  <url><loc>https://4print.com/stickers-labels/labels/custom-label.html</loc></url>
+  <url><loc>https://4print.com/stickers-labels/specialty-stickers/clear-sticker.html</loc></url>
+  <url><loc>https://4print.com/stickers-labels/business-labels/address-labels-return-address.html</loc></url>
+
+  <!-- Signs & Banners -->
+  <url><loc>https://4print.com/signs-banners/banners/vinyl-banners.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/posters/custom-posters.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/yard-signs/yard-signs.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/banners-with-stands/step-and-repeat-banner.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/decals-magnetic-signs/car-magnets.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/flags/feather-flag.html</loc></url>
+  <url><loc>https://4print.com/signs-banners/photo-prints/metal-print.html</loc></url>
+
+  <!-- Packaging -->
+  <url><loc>https://4print.com/packaging/folding-cartons.html</loc></url>
+  <url><loc>https://4print.com/packaging/corrugated.html</loc></url>
+  <url><loc>https://4print.com/packaging/overlapping.html</loc></url>
+  <url><loc>https://4print.com/packaging/others.html</loc></url>
+
+</urlset>
